@@ -6,3 +6,4 @@ This page describes the interface between the Raspberry Pi manager and the smart
 | A. Heartbeat  | Phones -> Raspberry Pi | Regular | Battery %, temperature, for each job: state, how long it's been running |
 | B. Job delegation  | Raspberry Pi -> Phone  | As needed | Docker image |
 | C. Job acknowledgement | Phone -> Raspberry Pi | In response to B | Yes/No |
+| D. Power ON/OFF | Raspberry Pi -> Smart Plugs | As needed in response to A | Turn power on or off |
