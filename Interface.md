@@ -1,0 +1,1 @@
+This page describes the interface between the Raspberry Pi manager and the smartphone workers.
