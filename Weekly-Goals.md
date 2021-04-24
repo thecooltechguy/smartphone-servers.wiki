@@ -4,7 +4,7 @@ Overall goal: Implement and test job submission, job delegation, and job acknowl
 0. Set up our workflow for the phones
 1. Figure out the ut api for battery level, etc. and add it to heartbeats (with hardcoded ip)
 2. Implement tasks
-3. Determine if phone can accept push notifications/otherwise how to manage communications instantiated by the raspberry pi
+3. Determine if phone can accept push notifications/otherwise how to manage communications instantiated by the raspberry pi (websockets potentially)
 ### Task management team
 1. Integrate Smart Plug code into existing server code
 2. Implement sending tasks to phones
