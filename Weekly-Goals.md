@@ -9,7 +9,7 @@ Overall goal: Implement and test job submission, job delegation, and job acknowl
 1. Integrate Smart Plug code into existing server code
 2. Implement sending tasks to phones
 3. Implement receiving a response from one of the phones and updating the state of each phone on a local database on the Pi
-4. Figure out and implement algorithms to distribute jobs based on phone states
+4. Figure out and implement algorithms to distribute jobs based on phone states (for now it will be simple, will add more in later weeks)
 ### Benchmarking team a.k.a. Emmanuel
 1. ...
 ### Integration (Jen)
