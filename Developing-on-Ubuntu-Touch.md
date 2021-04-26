@@ -24,3 +24,6 @@ Copy files to/from the device with:
 
 `adb push <local source> <phone dest>` \
 `adb pull <phone source> <local dest>` 
+
+### Enabling R/W mode
+By default, the UT root is read-only. Follow these instructions to enable writes: https://ubports.com/blog/ubports-news-1/post/terminal-chapter-3-3073
