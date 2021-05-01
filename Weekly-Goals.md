@@ -1,9 +1,9 @@
 ## Week 6 : May 1
 ### Mobile team
-Ruohan: Receiving and running tasks (coordinate with task management team)
+Ruohan: Receiving and running tasks (coordinate with task management team) \
 Jen: Figure out apt-get cache issue; determine if we can do docker/sysbench; fill in battery status, cpu use, disk use for heartbeats; add SD to phone.
 ### Task Management team
-Subhash: Finish end points for updating job status, integrate with socket-io
+Subhash: Finish end points for updating job status, integrate with socket-io \
 Eric: Integrating with socket-io
 ### Benchmarking
 Emmanuel: Make example git or docker images, get/set up phone from Jen, [optionally] build the box
