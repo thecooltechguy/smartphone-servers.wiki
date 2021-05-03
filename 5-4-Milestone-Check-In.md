@@ -13,3 +13,30 @@ A place to organize our thoughts for the meeting with Ryan.
 ## Integration
 
 # Left to do for MVP
+
+## Meeting outline
+
+### MVP
+Send a sample job from the raspberry pi to a phone, which the phone will download and execute. The sample job will be a simple python script that adds two numbers.
+
+### Milestones
+- Raspberry pi controlling the smart plugs for managing device power - DONE
+- Phones sending heartbeats to the Raspberry Pi - DONE
+- Phones running code from a URL - DONE
+- Raspberry pi sending a job to a phone - IN PROGRESS
+- User interface for submitting jobs to the Raspberry PI - IN PROGRESS
+- Getting benchmark results with `sysbench` - IN PROGRESS
+- Get benchmark results from running specific, standardized testing programs on the phones - IN PROGRESS
+- Constructing a physical prototype where the Raspberry pi is connected to multiple phones - NOT STARTED
+- Constructing the actual physical case housing the phones and the Raspberry Pi - NOT STARTED
+
+### Deliverables
+- Raspberry pi server (which handles device communication and task management/distribution among the devices)
+- Client software running on the phones that communicates with the Pi server and runs submitted jobs
+- Physical case to house the phones and Pi
+- A benchmarking suite to test the performance & efficiency of our setup
+
+### Schedule
+- Original schedule estimated MVP by end of week 7, but we'll have it done by end of this week.
+- In the next 2-3 weeks following that, we aim to finish our benchmarking suite and our physical case.
+- If further time allows, we also aim to add fault-tolerance to the job scheduling, so that important jobs can run on multiple phones in case of device failure, support job retrying, etc.
