@@ -27,3 +27,7 @@ Copy files to/from the device with:
 
 ### Enabling R/W mode
 By default, the UT root is read-only. Follow these instructions to enable writes: https://ubports.com/blog/ubports-news-1/post/terminal-chapter-3-3073
+
+### Known issues
+- [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery
+- [Not resolved] Internet not working? Even though it says it's connected
