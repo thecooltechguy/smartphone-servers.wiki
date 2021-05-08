@@ -30,4 +30,5 @@ By default, the UT root is read-only. Follow these instructions to enable writes
 
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery
-- [Not resolved] Internet not working? Even though it says it's connected
+- [Not resolved] Internet not working? Even though it says it's connected -> fixed by power cycling, but don't know how to prevent
+- Very little space allocated to system's folders like /var, should probably repartition the disk (since SD cards aren't an option)
