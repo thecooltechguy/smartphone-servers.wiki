@@ -1,8 +1,11 @@
 Guidelines for developing on Ubuntu Touch. Will be updated as we figure things out.
+
+Warning: Do not let the phone fully discharge! Otherwise it might enter a weird boot state.
+
 ### Enable Debug Mode
 [On the phone] Navigate to Settings -> About -> Developer Mode. Toggle developer mode on. Now when you connect your phone to your computer, it should be recognized.
 
-### Getting started with adb
+### Get started with adb
 More detailed instructions here: https://sturmflut.github.io/ubuntu/touch/2015/05/08/hacking-ubuntu-touch-part-4-developer-mode-and-ADB/
 
 `adb start-server` \
@@ -25,8 +28,17 @@ Copy files to/from the device with:
 `adb push <local source> <phone dest>` \
 `adb pull <phone source> <local dest>` 
 
-### Enabling R/W mode
-By default, the UT root is read-only. Follow these instructions to enable writes: https://ubports.com/blog/ubports-news-1/post/terminal-chapter-3-3073
+### Enable R/W mode
+By default, the UT root is read-only. To enable writes: 
+
+`sudo touch /userdata/.writable_image` \
+`sudo reboot`
+
+Based on: https://ubports.com/blog/ubports-news-1/post/terminal-chapter-3-3073
+
+### Remount apt cache
+By default, the apt-get cache is located at `/var/cache/apt`, but there isn't enough space in this partition for installing packages. To fix this, reroute the cache to /tmp:
+https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location/
 
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery
