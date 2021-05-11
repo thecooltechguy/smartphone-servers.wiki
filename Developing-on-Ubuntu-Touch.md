@@ -50,8 +50,13 @@ Add this line (make sure to keep the semi-colon):
 `sudo apt-get upgrade` 
 
 After that it's a good idea to run `sudo apt-get autoclean && sudo apt-get autoremove` every so often to clean the cache and remove unused packages.
+Also periodically run `sudo rm /var/lib/upower/*dat`
 
 From: https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location/
+
+### MISC dependencies
+`gcc-multilib`
+`build-essential`
 
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery, then enter recovery mode
