@@ -38,7 +38,20 @@ Based on: https://ubports.com/blog/ubports-news-1/post/terminal-chapter-3-3073
 
 ### Remount apt cache
 By default, the apt-get cache is located at `/var/cache/apt`, but there isn't enough space in this partition for installing packages. To fix this, reroute the cache to /tmp:
-https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location/
+
+`cd /tmp` \
+`mkdir apt` \
+`cd apt` \
+`mkdir partial` \
+`sudo nano /etc/apt/apt.conf` \
+Add this line (make sure to keep the semi-colon):
+`dir::cache::archives /tmp/apt;`
+`sudo apt-get update` \
+`sudo apt-get upgrade` \
+
+After that it's a good idea to run `sudo apt-get autoclean; sudo apt-get autoremove` every so often to clean the cache and remove unused packages.
+
+From: https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location/
 
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery
