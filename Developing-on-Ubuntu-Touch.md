@@ -45,7 +45,7 @@ By default, the apt-get cache is located at `/var/cache/apt`, but there isn't en
 `mkdir partial` \
 `sudo nano /etc/apt/apt.conf` \
 Add this line (make sure to keep the semi-colon):
-`dir::cache::archives /tmp/apt; \
+`dir::cache::archives /tmp/apt;` \
 `sudo apt-get update` \
 `sudo apt-get upgrade` 
 
