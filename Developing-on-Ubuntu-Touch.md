@@ -56,4 +56,4 @@ From: https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery, then enter recovery mode
 - restarts every so often
-- [Not resolved] Internet not working? Even though it says it's connected -> fixed by power cycling, but don't know how to prevent
+- [Not resolved] Internet not working? Even though it says it's connected -> one fix is `sudo service network-manager restart`
