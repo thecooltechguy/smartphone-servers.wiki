@@ -58,8 +58,10 @@ From: https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location
 `gcc-multilib`
 `build-essential`
 `python3-dev`
+`git`
 
 ### Known issues
 - [Resolved, I think] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, you have to open up the back and unplug/replug the battery, then enter recovery mode
+https://github.com/KDE/plasma-phone-dev-setup/commit/cce4f0dfe403b871a204bf8277501d15da53cec0#diff-16640cedf7044e5f5b3474cca779801e263f250dd88bd12929dbedaf7345eb0b
 - restarts every so often
 - [Not resolved] Internet not working? Even though it says it's connected -> one fix is `sudo service network-manager restart`
