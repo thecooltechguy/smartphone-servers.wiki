@@ -4,11 +4,12 @@ Jen: Record the smartplug functionality, set up 1-2 new phones, clean up the ut 
 Ruohan: Repartition phone, meet w/Jen to benchmark, add logic to check exit code, implement time out \
 Ruohan/Jen: Send heartbeats more often (every 3s), fill in the information for heartbeats, try docker again, unique identifiers \
 Emmanuel: Print the box, try Android rooting \
-Subhash and Eric:
+Subhash:
 - Use only phones that are 'healthy', prioritize phone with lowest cpu use
-- Be able to reschedule a job if it expires/implement time out
 - Have a 'cancel process' message type
 - Have unique identifiers for phones
+Eric:
+- Be able to reschedule a job if it expires/implement time out
 - Have logic for cutting power to phone that's misbehaving
 ## Week 6 : May 1
 ### Mobile team
