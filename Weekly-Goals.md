@@ -7,7 +7,7 @@ Emmanuel: Print the box, try Android rooting \
 Subhash:
 - Use only phones that are 'healthy', prioritize phone with lowest cpu use
 - Have a 'cancel process' message type
-- Have unique identifiers for phones \
+- Have unique identifiers for phones 
 
 Eric:
 - Be able to reschedule a job if it expires/implement time out
