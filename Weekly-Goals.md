@@ -8,6 +8,7 @@ Subhash:
 - Use only phones that are 'healthy', prioritize phone with lowest cpu use
 - Have a 'cancel process' message type
 - Have unique identifiers for phones \
+
 Eric:
 - Be able to reschedule a job if it expires/implement time out
 - Have logic for cutting power to phone that's misbehaving
