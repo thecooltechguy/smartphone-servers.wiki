@@ -1,5 +1,8 @@
-## Week 9 : May 22 
-
+## Week 9 : May 22 -- First half (e.g. todos for Wednesday)
+Jen: Finish landing page, clean up wiki \
+Subhash/Eric: Add Quickstart + Wyze pages \
+Emmanuel: Upload stl files/instructions for box, add page to Wiki \
+Ruohan: Change some phone logic to match the task team \
 ## Week 8 : May 15
 All: Work on written report \
 Jen: Record the smartplug functionality, set up 1-2 new phones, clean up the ut documentation, meet w/Ruohan to benchmark, print labels for phones \
