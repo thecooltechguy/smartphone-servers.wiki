@@ -1,6 +1,6 @@
 ## Week 9 : May 22 -- First half (e.g. todos for Wednesday)
 Jen: Finish landing page, clean up wiki \
-Subhash/Eric: Add Quickstart + Wyze pages \
+Subhash/Eric: Add Quickstart + Wyze pages, Subhash add new test files \
 Emmanuel: Upload stl files/instructions for box, add page to Wiki \
 Ruohan: Change some phone logic to match the task team 
 ## Week 8 : May 15
