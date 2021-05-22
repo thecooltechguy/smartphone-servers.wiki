@@ -1,7 +1,7 @@
 Follow these steps to get started developing on Ubuntu Touch (UT).
 
 ### 0. General Notes and Warnings
-Do not let the phone fully discharge! Otherwise it might enter a weird boot state. \
+Do not let the phone fully discharge! Otherwise it might enter a weird boot state.
 
 These guidelines were written while developing on Google Nexus 4 phones. They might not apply to all devices.
 
