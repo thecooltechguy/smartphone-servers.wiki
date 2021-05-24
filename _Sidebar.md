@@ -1,1 +1,0 @@
-Welcome! Here's an overview of our project.
