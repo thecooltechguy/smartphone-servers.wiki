@@ -1,4 +1,3 @@
-# Quickstart
 ## Requirements
 - Raspberry Pi
 - A compatible phone running Ubuntu Touch (with terminal access)
