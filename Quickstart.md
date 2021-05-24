@@ -36,7 +36,7 @@ This script will register a new device with the server and will send heartbeat t
 Be sure to follow the instructions in ***TODO: Link to wiki page describing how to setup a phone for this project*** to ensure that the phone is properly setup before it is registered with the Pi server. This would also involve setting up a Wyze smart plug for this device, which you can learn more about [here](Wyze Plug Setup).
 
 
-### Start a real-time communication channel between the phone and the server
+### [Phone] Start a real-time communication channel between the phone and the server
 ```shell script
 cd phones/
 python client.py
