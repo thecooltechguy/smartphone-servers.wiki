@@ -1,51 +1,62 @@
 # Quickstart
-## Install python dependencies for the server
+## Requirements
+- Raspberry Pi
+- A compatible phone running Ubuntu Touch (with terminal access)
+- A Wyze smart plug
+
+## [Server] Install python dependencies
 ```shell script
+cd pi_server/
 pip install -r requirements.txt
 ```
 
-## Create the database
+## [Server] Create the database
 **Note:** Only the first time the server is run on a new Pi
 ```shell script
+cd pi_server/
 python create_db.py
 ```
 After running this command, a `database.db` file should be created in the current folder (`pi_server`).
 
-## Start the backend API server
+## [Server] Start the backend API server
 ```shell script
+cd pi_server/
 python app.py
 ```
 
 ## MVP workflow
-### Register a new device
+### [Phone] Register a new device
 ```shell script
-cd ../phones # go to the phones/ folder
+cd phones/
 python send_heartbeat.py &
 ```
 
-This script will register a new device with the server and will send heartbeat to the server every 60 seconds in the background. This script should be run from the phone.
+This script will register a new device with the server and will send heartbeat to the server every 5 seconds in the background. This script should be run from the phone. The Pi server uses device heartbeats to keep track of the phones that are still healthy and operational. Be sure to inspect this `send_heartbeat.py` file to learn more about the logic behind the periodic heartbeat process.
 
-### Open a socket
+Be sure to follow the instructions in ***TODO: Link to wiki page describing how to setup a phone for this project*** to ensure that the phone is properly setup before it is registered with the Pi server. This would also involve setting up a Wyze smart plug for this device, which you can learn more about [here](Wyze Plug Setup).
+
+
+### Start a real-time communication channel between the phone and the server
 ```shell script
-cd ../phones # go to the phones/ folder
+cd phones/
 python client.py
 ```
-This script will register a new device with the server and will open a real-time socket communication with the server. This script should be run form the phone.
+This script will register this device with the server (if it has not been registered already) and will open a real-time socket communication with the server. This script should be run from the phone.
 
 ### Submit a new task
 ```shell script
-cd ../tests # go to the tests/ folder
+cd tests/
 python test_send_task.py
 ```
 
 This script will submit a new task (with the job's code URL being `https://github.com/jfswitzer/ut_test.git`) to the Pi server.
-Once this is done, go back to the terminal running the `test_socketio_phone.py` script process.
-You should see this "device" receive the job, work on it (for 5 secs), and then update the server saying that the job has finished.
+Once this is done, go back to the terminal running the `client.py` script process.
+You should see this "device" receive the job, work on it (for ~5 secs), and then update the server saying that the job has finished.
 
 Be sure to checkout the `client.py` file's code to see the actual code/requests logic for receiving jobs and sending updates on the jobs (such as when they succeed/fail, etc.)
 
 ### View jobs and devices
-At any point in this workflow, you can always view all devices and jobs with the following cURL commands:
+At any point in this workflow, you can always view all devices and jobs registered with the Pi server using the following cURL commands:
 
 #### Devices
 ```shell script
@@ -100,33 +111,3 @@ Example response:
   "success": true
 }
 ```
-
-### Send a heartbeat
-This would be sent from the phones to the server
-
-```shell script
-curl --location --request POST 'http://127.0.0.1:5000/devices/dev1/heartbeat/' \
---header 'Content-Type: application/json' \
---data-raw '{
-    "system" : {
-        "cpu" : 0.8,
-        "memory" : 16
-    }
-}'
-```
-
-Example response:
-```json
-{
-    "success": true
-}
-```
-
-## Setting up Wyze Smart Plug
-1. Create a Wyze account and connect the smart plug to your account
-2. Create a IFTTT account and connect your Wyze account to it
-3. Create two IFTTT applets
-    - Applet 1: If webhook with "battery_low" event, then turn on the smart plug.
-    - Applet 2: If webhook with "battery_high" event, then turn off the smart plug.
-4. Find your URL key: https://ifttt.com/maker_webhooks/ and click on Documentation.
-5. Use your URL key to register the device through the pi_server
