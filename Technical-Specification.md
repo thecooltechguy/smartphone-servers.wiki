@@ -1,4 +1,5 @@
-This page describes the interface between the Raspberry Pi manager and the smartphone workers.
+# Interface
+This section describes the interface between the Raspberry Pi manager and the smartphone workers.
 
 ## Types of messages
 | Type  | Sender -> Receiver | Frequency | Contents |
