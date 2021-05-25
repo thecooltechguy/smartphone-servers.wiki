@@ -22,4 +22,4 @@ Our mid-semester demo videos can be found here:
 2. Power management demo -- https://youtu.be/Mx6LJpP9_fM
 
 ## Documentation
-Documentation, including guidelines for reproducing our work, is found in the `Reproducing our work` section of the Wiki.
+Documentation, including guidelines for reproducing our work, is found in the [Reproducing our work](https://github.com/thecooltechguy/smartphone-servers/wiki/III.-Reproducing-our-work) section.
