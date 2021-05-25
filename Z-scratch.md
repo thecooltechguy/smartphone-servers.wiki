@@ -43,3 +43,12 @@ Send a sample job from the raspberry pi to a phone, which the phone will downloa
 - Original schedule estimated MVP by end of week 7, but we'll have it done by end of this week.
 - In the next 2-3 weeks following that, we aim to finish our benchmarking suite and our physical case.
 - If further time allows, we also aim to add fault-tolerance to the job scheduling, so that important jobs can run on multiple phones in case of device failure, support job retrying, etc.
+
+# Links
+## Put all relevant links 
+
+### Course materials
+Project specifications: https://www.overleaf.com/3254262872kdykmhqwkcbw
+
+### Google drive
+Google drive folder: https://drive.google.com/drive/folders/1seUEuyJ0AYfaMmjsHsWMcX0Nxt-EvhUo?usp=sharing
