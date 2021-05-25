@@ -52,3 +52,8 @@ Project specifications: https://www.overleaf.com/3254262872kdykmhqwkcbw
 
 ### Google drive
 Google drive folder: https://drive.google.com/drive/folders/1seUEuyJ0AYfaMmjsHsWMcX0Nxt-EvhUo?usp=sharing
+
+# Relevant Papers
+https://journals.sagepub.com/doi/full/10.1177/0361198119845654
+
+https://www.sciencedirect.com/science/article/pii/S2590116819300347
