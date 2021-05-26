@@ -1,4 +1,5 @@
-# Overview
+# Approach
+
 There are two major components to our implementation: The management software, which is implemented on a Raspberry Pi, and the worker software, which is implemented on the cell phones.
 
 **Hardware:** We are using the following hardware: (1) For the manager, the Raspberry Pi 4 Model B with 8GB of RAM; (2) For the workers, three used Google Nexus 4 phones; (3) and for the smart plugs, the Wyze Indoor Smart Plug. 
