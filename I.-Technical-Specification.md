@@ -1,19 +1,23 @@
-### Overview
+## _A. Overview_
 <img align="left" src="https://github.com/thecooltechguy/smartphone-servers/blob/main/reports/images/sys_diagram.png" alt="system diagram" width="400"> 
 
+The data center consists of three main components: the **phone bank** itself, a collection of used smartphones; a **smartplug-enabled power strip**, which allows power to the phones to be controlled remotely; and a **controller**, which is responsible for managing power and distributing tasks among the phones. 
 
-### Interface Specification
-This section describes the interface between the Raspberry Pi manager and the smartphone workers.
+The controller receives incoming job submissions, and distributes them amongst the phones. The jobs themselves are executed on the phones, with results returned back to the controller. The controller is also responsible for monitoring the battery status of each smartphone, and toggling the associated smartplug accordingly to keep the battery levels within 20-80%.
 
-| Type  | Sender -> Receiver | Frequency | Contents |
-| ------------- | ------------- | ------------- | ------------- |
-| A. Heartbeat  | Phones -> Raspberry Pi | Regular | Battery %, temperature, for each job: state, how long it's been running |
-| B. Job delegation  | Raspberry Pi -> Phone  | As needed in response to E | Docker image, max memory/cpu, max runtime |
-| C. Job acknowledgement | Phone -> Raspberry Pi | In response to B | Yes/No |
-| D. Power ON/OFF | Raspberry Pi -> Smart Plugs | As needed in response to A | Turn power on or off |
-| E. Job submission | User -> Raspberry Pi | As needed | Docker image, max memory/cpu, max runtime, (?) desired redundancy |
+## _B. Interface Specification_
+This section describes in more detail the interface between each of the components introduced in Section A.
 
-### Implementation
+| Type  | Sender | Receiver | Frequency | Contents |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| A. Job submission | User | Raspberry Pi | As needed | Link to repo, resources requested |
+| B. Job delegation  | Raspberry Pi | Phone  | As needed in response to A | Link to repo, resources requested |
+| C. Job acknowledgement | Phone | Raspberry Pi | In response to B | Job accept/reject |
+| D. Heartbeat  | Phone | Raspberry Pi | Regular | Battery %, CPU use, state of each job |
+| E. Power ON/OFF | Raspberry Pi | Smart Plugs | As needed in response to D | Toggle power |
+
+
+## _C. Implementation_
 There are two major components to our implementation: The management software, which is implemented on a Raspberry Pi, and the worker software, which is implemented on the cell phones.
 
 **Hardware:** We are using the following hardware: (1) For the manager, the Raspberry Pi 4 Model B with 8GB of RAM; (2) For the workers, three used Google Nexus 4 phones; (3) and for the smart plugs, the Wyze Indoor Smart Plug. 
