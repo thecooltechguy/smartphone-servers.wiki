@@ -21,7 +21,8 @@ This section describes in more detail the interface between each of the componen
 There are two major components to our implementation: The management software, which is implemented on a Raspberry Pi, and the worker software, which is implemented on the smartphones.
 
 **Hardware:** We are using the following hardware: (1) For the manager, the Raspberry Pi 4 Model B with 8GB of RAM; (2) For the workers, three used Google Nexus 4 phones; (3) and for the smart plugs, the Wyze Indoor Smart Plug. 
-** Software: ** Jobs are submitted to the Raspberry Pi as links to Github repos. The Raspberry Pi management software, which is implemented as a Python module running on Raspbian, is responsible for disseminating these links to the workers (the phones). 
+
+**Software:** Jobs are submitted to the Raspberry Pi as links to Github repos. The Raspberry Pi management software, which is implemented as a Python module running on Raspbian, is responsible for disseminating these links to the workers (the phones). 
 
 Since the phones are running a version of Ubuntu, we are able to implement the worker software in Python, and invoke it via a bash script. When one of the phones wishes to instantiate a job, it uses the link provided by the manager to pull the appropriate Git repo, and then executes the program hosted on that repo according to the job specifications provided.
 
