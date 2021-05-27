@@ -8,11 +8,11 @@ For our 237D final project, we take an alternate approach: Expanding the lifetim
 The management device receives incoming job submissions, and distributes them amongst the phones. The actual computations themselves are performed on the phones themselves. To evaluate our system, we test it on a variety of common computational tasks, such as factoring large prime numbers. We package all of these components together into a 3D-printed chassis, the designs for which we also make public.
 
 ## Team Members
-**Subhash Ramesh**
-**Eric Siu**
-**Emanoel Zadorian**
-**Ruohan Hu**
-**Jennifer Switzer**
+- **Subhash Ramesh**
+- **Eric Siu**
+- **Emanoel Zadorian**
+- **Ruohan Hu**
+- **Jennifer Switzer**
 
 ## 237D Class Materials
 Reports and presentations can be found in the `reports` folder.
