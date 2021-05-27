@@ -33,7 +33,7 @@ python send_heartbeat.py &
 
 This script will register a new device with the server and will send heartbeat to the server every 5 seconds in the background. This script should be run from the phone. The Pi server uses device heartbeats to keep track of the phones that are still healthy and operational. Be sure to inspect this `send_heartbeat.py` file to learn more about the logic behind the periodic heartbeat process.
 
-Be sure to follow the instructions [[here| Developing on Ubuntu Touch]] to ensure that the phone is properly setup before it is registered with the Pi server. This would also involve setting up a Wyze smart plug for this device, which you can learn more about [[here|Wyze Plug Setup]].
+Be sure to follow the instructions [here](#developing-on-ubuntu-touch) to ensure that the phone is properly setup before it is registered with the Pi server. This would also involve setting up a Wyze smart plug for this device, which you can learn more about [here](#how-to-setup-wyze-smart-plugs).
 
 
 ### [Phone] Start a real-time communication channel between the phone and the server
