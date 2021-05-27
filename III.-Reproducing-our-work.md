@@ -192,3 +192,6 @@ After that it's a good idea to run `sudo apt-get autoclean && sudo apt-get autor
 - [Resolved] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, and recovery mode isn't working, you nay have to open up the back and unplug/replug the battery, then enter recovery mode. If recovery mode works, try re-flashing the operating system with the ubports installer.
 - [Resolved] Sometimes the internet stops working, even though the phone says it's connected. One fix is to run `sudo service network-manager restart`
 - [Unresolved] Phone restarts every so often
+
+# Physical case
+The files for 3D-printing our physical case can be found [here](3dprint_files).
