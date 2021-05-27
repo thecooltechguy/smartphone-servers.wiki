@@ -194,4 +194,4 @@ After that it's a good idea to run `sudo apt-get autoclean && sudo apt-get autor
 - [Unresolved] Phone restarts every so often
 
 # Physical case
-The files for 3D-printing our physical case can be found [here](3dprint_files).
+The files for 3D-printing our physical case can be found [here](./3dprint_files).
