@@ -161,10 +161,10 @@ By default, the UT root is read-only. To enable writes:
 `sudo touch /userdata/.writable_image` \
 `sudo reboot`
 
-### 4. Repartition the drive
-UT allocates very little space for systems' folders, making it difficult to install packages. To fix this, run:
+### 4. Repartition the drive by running [repartition.sh](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/repartition.sh).
+UT allocates very little space for systems' folders, making it difficult to install packages. This script fixes this.
 
-https://github.com/KDE/plasma-phone-dev-setup/commit/cce4f0dfe403b871a204bf8277501d15da53cec0#diff-16640cedf7044e5f5b3474cca779801e263f250dd88bd12929dbedaf7345eb0b
+Source: https://github.com/KDE/plasma-phone-dev-setup/commit/cce4f0dfe403b871a204bf8277501d15da53cec0#diff-16640cedf7044e5f5b3474cca779801e263f250dd88bd12929dbedaf7345eb0b
 
 ### 4. Run the [init.sh script](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/init.sh) to install all needed dependencies.
 
