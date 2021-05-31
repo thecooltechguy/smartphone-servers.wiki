@@ -166,27 +166,7 @@ UT allocates very little space for systems' folders, making it difficult to inst
 
 https://github.com/KDE/plasma-phone-dev-setup/commit/cce4f0dfe403b871a204bf8277501d15da53cec0#diff-16640cedf7044e5f5b3474cca779801e263f250dd88bd12929dbedaf7345eb0b
 
-### [Optional, alternative to 4] Remount apt cache
-From: https://abz89.wordpress.com/2010/02/11/change-an-apt-cache-folder-location/ \
-By default, the apt-get cache is located at `/var/cache/apt`, but there isn't enough space in this partition for installing packages. To fix this, reroute the cache to /tmp:
-
-`cd /tmp` \
-`mkdir apt` \
-`cd apt` \
-`mkdir partial` \
-`sudo nano /etc/apt/apt.conf` \
-Add this line (make sure to keep the semi-colon):
-`dir::cache::archives /tmp/apt;` \
-`sudo apt-get update` \
-`sudo apt-get upgrade` 
-
-After that it's a good idea to run `sudo apt-get autoclean && sudo apt-get autoremove` every so often to clean the cache and remove unused packages. Also periodically run `sudo rm /var/lib/upower/*dat`
-
-### 5. Install MISC dependencies
-`gcc-multilib`
-`build-essential`
-`python3-dev`
-`git`
+### 4. Run the init.sh script in the `phones` folder to install all needed dependencies.
 
 ### Known issues
 - [Resolved] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, and recovery mode isn't working, you nay have to open up the back and unplug/replug the battery, then enter recovery mode. If recovery mode works, try re-flashing the operating system with the ubports installer.
