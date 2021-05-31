@@ -161,12 +161,19 @@ By default, the UT root is read-only. To enable writes:
 `sudo touch /userdata/.writable_image` \
 `sudo reboot`
 
-### 4. Repartition the drive by running [repartition.sh](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/repartition.sh).
+### 4. Install git and clone this repo (you will need to connect the phone to the internet to do so.)
+`sudo apt-get update` \
+`sudo apt-get install git` \
+`git clone https://github.com/thecooltechguy/smartphone-servers`
+
+### 5. Repartition the drive by running [repartition.sh](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/repartition.sh).
 UT allocates very little space for systems' folders, making it difficult to install packages. This script fixes this.
+`cd smartphone-servers/phones` \
+`sudo ./repartition.sh`
 
 Source: https://github.com/KDE/plasma-phone-dev-setup/commit/cce4f0dfe403b871a204bf8277501d15da53cec0#diff-16640cedf7044e5f5b3474cca779801e263f250dd88bd12929dbedaf7345eb0b
 
-### 4. Run the [init.sh script](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/init.sh) to install all needed dependencies.
+### 6. Run the [init.sh script](https://github.com/thecooltechguy/smartphone-servers/blob/main/phones/init.sh) to install all needed dependencies.
 
 ### Known issues
 - [Resolved] If you let the phone die, it may enter a weird boot state where it just shows the google logo; if this happens, and recovery mode isn't working, you nay have to open up the back and unplug/replug the battery, then enter recovery mode. If recovery mode works, try re-flashing the operating system with the ubports installer.
