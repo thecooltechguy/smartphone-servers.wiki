@@ -141,7 +141,7 @@ You should now see a device listed. If no devices are listed, your machine isn't
 
 `adb get-state` 
 
-This will prompt you to check the phone for a dialogue box. Click 'enable' on that box. 
+This may prompt you to check the phone for a dialogue box. Click 'enable' on that box. 
 
 You can now:
 
